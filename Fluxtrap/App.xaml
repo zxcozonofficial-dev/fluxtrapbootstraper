@@ -1,0 +1,53 @@
+<Application x:Class="Fluxtrap.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:Fluxtrap"
+             xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
+             xmlns:converters="clr-namespace:Fluxtrap.UI.Converters"
+             ShutdownMode="OnExplicitShutdown"
+             DispatcherUnhandledException="GlobalExceptionHandler">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ui:ThemesDictionary Theme="Dark" />
+                <ui:ControlsDictionary />
+                <ResourceDictionary x:Name="CustomTheme" Source="UI/Style/Dark.xaml" />
+                <ResourceDictionary x:Name="Default" Source="UI/Style/Default.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+
+            <FontFamily x:Key="Rubik">pack://application:,,,/Resources/Fonts/#Rubik Light</FontFamily>
+            <FontFamily x:Key="LainFont">Consolas</FontFamily>
+
+            <!-- Lain Style Overrides -->
+            <Color x:Key="SystemAccentColor">#1a7a24</Color>
+            <Color x:Key="SystemAccentColorPrimary">#166a1e</Color>
+            <Color x:Key="SystemAccentColorSecondary">#125718</Color>
+            <Color x:Key="SystemAccentColorTertiary">#0e4412</Color>
+            
+            <SolidColorBrush x:Key="SystemControlBackgroundAccentBrush" Color="{StaticResource SystemAccentColor}"/>
+            <SolidColorBrush x:Key="SystemControlForegroundAccentBrush" Color="#00FF00"/>
+
+            <Style TargetType="Hyperlink">
+                <Style.Triggers>
+                    <Trigger Property="IsMouseOver" Value="True">
+                        <Setter Property="Foreground" Value="#00FF00" />
+                        <Setter Property="TextDecorations" Value="Underline" />
+                    </Trigger>
+                </Style.Triggers>
+                <Setter Property="TextDecorations" Value="None" />
+                <Setter Property="Foreground" Value="#1a7a24" />
+            </Style>
+
+            <Style TargetType="Window">
+                <Setter Property="Background" Value="#050505"/>
+                <Setter Property="Foreground" Value="#00FF00"/>
+                <Setter Property="FontFamily" Value="Consolas"/>
+            </Style>
+
+            <converters:StringFormatConverter x:Key="StringFormatConverter" />
+            <converters:RangeConverter x:Key="RangeConverter" />
+            <converters:EnumNameConverter x:Key="EnumNameConverter" />
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
+
