@@ -19,7 +19,7 @@ namespace Fluxtrap
         public const string ProjectName = "Fluxtrap";
 #endif
         public const string ProjectOwner = "Fluxtrap";
-        public const string ProjectRepository = "justzipka/Fluxtrap";
+        public const string ProjectRepository = "zxcozonofficial-dev/fluxtrapbootstraper";
         public const string ProjectDownloadLink = "https://fluxtraplabs.com";
         public const string ProjectHelpLink = "https://fluxtraplabs.com/wiki/help/";
         public const string ProjectSupportLink = "https://github.com/fluxtraplabs/fluxtrap/issues/new";
