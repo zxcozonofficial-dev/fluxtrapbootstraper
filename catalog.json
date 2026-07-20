@@ -1,0 +1,18 @@
+[
+  {
+    "id": "fastflags-low-pc-boost",
+    "title": "Ультра FPS Boost (Для слабых ПК)",
+    "description": "Полностью отключает текстуры, тени и сглаживание. Идеально для повышения FPS на очень слабых компьютерах.",
+    "author": "Fluxtrap Team",
+    "type": "FastFlag",
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/flags/fps_boost.json"
+  },
+  {
+    "id": "skybox-synthwave",
+    "title": "Ретро Synthwave Небо",
+    "description": "Заменяет стандартное небо Роблокса на крутой неоновый ретро-закат (Стиль 80-х).",
+    "author": "justzipka",
+    "type": "Skybox",
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/synthwave.zip"
+  }
+]
