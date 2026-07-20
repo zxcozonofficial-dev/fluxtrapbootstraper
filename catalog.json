@@ -5,7 +5,8 @@
     "description": "Полностью отключает текстуры, тени и сглаживание. Идеально для повышения FPS на очень слабых компьютерах.",
     "author": "Fluxtrap Team",
     "type": "FastFlag",
-    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/flags/fps_boost.json"
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/flags/fps_boost.json",
+    "preview_url": "https://images.unsplash.com/photo-1614624532983-4ce03382d63d?q=80&w=800&auto=format&fit=crop"
   },
   {
     "id": "skybox-synthwave",
@@ -13,6 +14,16 @@
     "description": "Заменяет стандартное небо Роблокса на крутой неоновый ретро-закат (Стиль 80-х).",
     "author": "justzipka",
     "type": "Skybox",
-    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/synthwave.zip"
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/synthwave.zip",
+    "preview_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": "skybox-starry-night",
+    "title": "Звездная Ночь",
+    "description": "Реалистичное темное небо с миллионами звезд и млечным путем.",
+    "author": "PolyHaven",
+    "type": "Skybox",
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/synthwave.zip",
+    "preview_url": "https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=800&auto=format&fit=crop"
   }
 ]
