@@ -1,29 +1,227 @@
 [
   {
-    "id": "fastflags-low-pc-boost",
-    "title": "Ультра FPS Boost (Для слабых ПК)",
-    "description": "Полностью отключает текстуры, тени и сглаживание. Идеально для повышения FPS на очень слабых компьютерах.",
-    "author": "Fluxtrap Team",
-    "type": "FastFlag",
-    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/flags/fps_boost.json",
-    "preview_url": "https://images.unsplash.com/photo-1614624532983-4ce03382d63d?q=80&w=800&auto=format&fit=crop"
+    "id": "skybox-aurora",
+    "title": "Aurora",
+    "description": "Северное сияние — завораживающие зелёные переливы на ночном небе.",
+    "author": "Community",
+    "type": "Skybox",
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/aurora.zip",
+    "preview_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/previews/aurora.png"
   },
   {
-    "id": "skybox-synthwave",
-    "title": "Ретро Synthwave Небо",
-    "description": "Заменяет стандартное небо Роблокса на крутой неоновый ретро-закат (Стиль 80-х).",
-    "author": "justzipka",
+    "id": "skybox-beautiful",
+    "title": "Beautiful",
+    "description": "Красивое яркое небо с облаками и мягким освещением.",
+    "author": "Community",
     "type": "Skybox",
-    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/synthwave.zip",
-    "preview_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=800&auto=format&fit=crop"
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/beautiful.zip",
+    "preview_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/previews/beautiful.png"
   },
   {
-    "id": "skybox-starry-night",
-    "title": "Звездная Ночь",
-    "description": "Реалистичное темное небо с миллионами звезд и млечным путем.",
-    "author": "PolyHaven",
+    "id": "skybox-blue",
+    "title": "Blue",
+    "description": "Чистое голубое небо — минималистичный и спокойный стиль.",
+    "author": "Community",
     "type": "Skybox",
-    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/starry_night.zip",
-    "preview_url": "https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=800&auto=format&fit=crop"
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/blue.zip",
+    "preview_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/previews/blue.png"
+  },
+  {
+    "id": "skybox-chill-gray",
+    "title": "Chill Gray",
+    "description": "Серое пасмурное небо с мягкой атмосферой — для тех, кто любит спокойствие.",
+    "author": "Community",
+    "type": "Skybox",
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/chill_gray.zip",
+    "preview_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/previews/chill_gray.png"
+  },
+  {
+    "id": "skybox-chill-pink",
+    "title": "Chill Pink",
+    "description": "Нежно-розовое небо — вайб и эстетика.",
+    "author": "Community",
+    "type": "Skybox",
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/chill_pink.zip",
+    "preview_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/previews/chill_pink.png"
+  },
+  {
+    "id": "skybox-chromakey",
+    "title": "ChromaKey",
+    "description": "Зелёный хромакей — для видео-продакшна и креативных проектов.",
+    "author": "Community",
+    "type": "Skybox",
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/chromakey.zip",
+    "preview_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/previews/chromakey.png"
+  },
+  {
+    "id": "skybox-cyan",
+    "title": "Cyan",
+    "description": "Яркое бирюзовое небо — свежий и сочный оттенок.",
+    "author": "Community",
+    "type": "Skybox",
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/cyan.zip",
+    "preview_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/previews/cyan.png"
+  },
+  {
+    "id": "skybox-emo",
+    "title": "Emo",
+    "description": "Тёмное, мрачное небо — для настоящих эмо.",
+    "author": "Community",
+    "type": "Skybox",
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/emo.zip",
+    "preview_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/previews/emo.png"
+  },
+  {
+    "id": "skybox-goodnight",
+    "title": "Goodnight",
+    "description": "Красивый закат переходящий в ночь — спокойной ночи!",
+    "author": "Community",
+    "type": "Skybox",
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/goodnight.zip",
+    "preview_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/previews/goodnight.png"
+  },
+  {
+    "id": "skybox-hades",
+    "title": "Hades",
+    "description": "Огненное адское небо — для хардкорных PvP сессий.",
+    "author": "Community",
+    "type": "Skybox",
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/hades.zip",
+    "preview_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/previews/hades.png"
+  },
+  {
+    "id": "skybox-hazy",
+    "title": "Hazy",
+    "description": "Туманное и дымчатое небо с приглушёнными оттенками.",
+    "author": "Community",
+    "type": "Skybox",
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/hazy.zip",
+    "preview_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/previews/hazy.png"
+  },
+  {
+    "id": "skybox-light-blue",
+    "title": "Light Blue",
+    "description": "Светло-голубое небо — классический и чистый вариант.",
+    "author": "Community",
+    "type": "Skybox",
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/light_blue.zip",
+    "preview_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/previews/light_blue.png"
+  },
+  {
+    "id": "skybox-light-pink",
+    "title": "Light Pink",
+    "description": "Светло-розовое небо — нежная и милая эстетика.",
+    "author": "Community",
+    "type": "Skybox",
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/light_pink.zip",
+    "preview_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/previews/light_pink.png"
+  },
+  {
+    "id": "skybox-moonlight",
+    "title": "Moonlight",
+    "description": "Лунная ночь — мягкий свет луны и спокойная атмосфера.",
+    "author": "Community",
+    "type": "Skybox",
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/moonlight.zip",
+    "preview_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/previews/moonlight.png"
+  },
+  {
+    "id": "skybox-neonsky",
+    "title": "NeonSky",
+    "description": "Неоновое небо — яркие кислотные оттенки и киберпанк вайб.",
+    "author": "Community",
+    "type": "Skybox",
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/neonsky.zip",
+    "preview_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/previews/neonsky.png"
+  },
+  {
+    "id": "skybox-neonsky2",
+    "title": "NeonSky 2",
+    "description": "Неоновое небо v2 — ещё ярче и насыщеннее.",
+    "author": "Community",
+    "type": "Skybox",
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/neonsky2.zip",
+    "preview_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/previews/neonsky2.png"
+  },
+  {
+    "id": "skybox-night",
+    "title": "Night",
+    "description": "Тёмная ночь — глубокое тёмное небо со звёздами.",
+    "author": "Community",
+    "type": "Skybox",
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/night.zip",
+    "preview_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/previews/night.png"
+  },
+  {
+    "id": "skybox-orange",
+    "title": "Orange",
+    "description": "Оранжевый закат — тёплые тона и атмосфера золотого часа.",
+    "author": "Community",
+    "type": "Skybox",
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/orange.zip",
+    "preview_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/previews/orange.png"
+  },
+  {
+    "id": "skybox-overcast",
+    "title": "Overcast",
+    "description": "Пасмурное облачное небо — реалистичная облачность.",
+    "author": "Community",
+    "type": "Skybox",
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/overcast.zip",
+    "preview_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/previews/overcast.png"
+  },
+  {
+    "id": "skybox-pandora",
+    "title": "Pandora",
+    "description": "Небо Пандоры — фантастический инопланетный пейзаж.",
+    "author": "Community",
+    "type": "Skybox",
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/pandora.zip",
+    "preview_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/previews/pandora.png"
+  },
+  {
+    "id": "skybox-pink-sunrise",
+    "title": "Pink Sunrise",
+    "description": "Розовый рассвет — нежные розовые тона восходящего солнца.",
+    "author": "Community",
+    "type": "Skybox",
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/pink_sunrise.zip",
+    "preview_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/previews/pink_sunrise.png"
+  },
+  {
+    "id": "skybox-red",
+    "title": "Red",
+    "description": "Красное небо — агрессивный и мощный стиль.",
+    "author": "Community",
+    "type": "Skybox",
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/red.zip",
+    "preview_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/previews/red.png"
+  },
+  {
+    "id": "skybox-space-blue",
+    "title": "Space Blue",
+    "description": "Голубой космос — глубокий тёмно-синий с космическим свечением.",
+    "author": "Community",
+    "type": "Skybox",
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/space_blue.zip",
+    "preview_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/previews/space_blue.png"
+  },
+  {
+    "id": "skybox-spooky",
+    "title": "Spooky",
+    "description": "Жуткое небо — тёмная и пугающая хеллоуинская атмосфера.",
+    "author": "Community",
+    "type": "Skybox",
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/spooky.zip",
+    "preview_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/previews/spooky.png"
+  },
+  {
+    "id": "skybox-universe",
+    "title": "Universe",
+    "description": "Вселенная — космический пейзаж с туманностями и галактиками.",
+    "author": "Community",
+    "type": "Skybox",
+    "download_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/skies/universe.zip",
+    "preview_url": "https://raw.githubusercontent.com/zxcozonofficial-dev/fluxtrapbootstraper/main/library/previews/universe.png"
   }
 ]
