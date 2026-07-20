@@ -1,0 +1,5 @@
+{
+  "FFlagDisablePostFx": "True",
+  "FIntRenderShadowIntensity": "0",
+  "FFlagDebugGraphicsDisableDirect3D11": "True"
+}
